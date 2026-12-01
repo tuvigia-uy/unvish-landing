@@ -45,6 +45,8 @@ h2 { font-size: clamp(32px, 4.6vw, 52px); max-width: 760px; margin-bottom: 22px;
 .btn { display: inline-flex; align-items: center; padding: 13px 28px; border-radius: 999px; font-size: 14px; font-weight: 600; border: 1px solid transparent; cursor: pointer; }
 .btn.primary { background: var(--teal); color: var(--navy); border-color: var(--teal); }
 .btn.primary:hover { background: transparent; color: var(--teal); }
+.btn.outline { color: var(--paper); border-color: var(--line-dark); }
+.btn.outline:hover { background: var(--paper); color: var(--navy); border-color: var(--paper); }
 .btn.dark { background: var(--navy); color: var(--paper); border-color: var(--navy); }
 .btn.dark:hover { background: transparent; color: var(--navy); }
 .icon-btn { width: 56px; height: 56px; border-radius: 50%; border: 1px solid var(--line-dark); display: grid; place-items: center; color: var(--paper); }
@@ -74,6 +76,7 @@ nav.is-up .up-label { max-width: 120px; margin-left: 10px; opacity: 1; }
 .hero h1 { font-size: clamp(38px, 6.2vw, 80px); font-weight: 700; max-width: 980px; margin-bottom: 28px; }
 .hero h1 .hl { color: var(--teal); }
 .hero p { font-size: clamp(17px, 2vw, 21px); color: var(--on-dark-2); max-width: 580px; margin-bottom: 40px; }
+.hero .ctas { display: flex; gap: 12px; flex-wrap: wrap; }
 .hacker-img { position: absolute; right: 0; top: 0; z-index: 0; width: min(78%, 1100px); height: 100%; object-fit: cover; object-position: 50% 30%; pointer-events: none; mix-blend-mode: lighten; -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 45%); mask-image: linear-gradient(90deg, transparent 0%, #000 45%); }
 .hero::after { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(90deg, #101C2C 22%, rgba(16,28,44,.5) 55%, rgba(16,28,44,0)), linear-gradient(0deg, #101C2C, transparent 18%); }
 .hero::before { content: ""; position: absolute; inset: -50%; z-index: 1; pointer-events: none; opacity: .09; mix-blend-mode: screen;
@@ -101,42 +104,13 @@ nav.is-up .up-label { max-width: 120px; margin-left: 10px; opacity: 1; }
 .pillars h3 { font-size: 20px; margin-bottom: 8px; }
 .pillars p { color: var(--ink-2); font-size: 15px; line-height: 1.55; }
 
-/* Integración */
-.integ { padding-block: 96px; }
-.flow { list-style: none; display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; margin-top: 48px; }
-.flow li { position: relative; background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 24px 20px; }
-.flow li:not(:last-child)::after { content: ""; position: absolute; top: 50%; right: -16px; width: 16px; height: 2px; background: var(--slate); }
-.flow h3 { font-size: 17px; margin-bottom: 8px; }
-.flow p { font-size: 14px; line-height: 1.5; color: var(--ink-2); }
-.flow li.us { background: var(--navy); border-color: var(--navy); }
-.flow li.us h3 { color: var(--paper); }
-.flow li.us p { color: var(--on-dark-2); }
-.code.integ-code { max-width: 760px; margin: 40px auto 0; background: var(--navy); }
-.code { background: rgba(0,0,0,.28); border: 1px solid var(--line-dark); border-radius: 20px; overflow: hidden; }
-
-/* La solución */
-.sol { display: grid; grid-template-columns: minmax(240px, 320px) 1fr; gap: 32px; margin-top: 48px; align-items: stretch; }
-.tabs { display: flex; flex-direction: column; gap: 6px; }
-.tabs button { font: inherit; font-size: 16px; font-weight: 500; text-align: left; padding: 16px 20px; border-radius: 12px; border: 1px solid transparent; background: transparent; color: var(--on-dark-2); cursor: pointer; }
-.tabs button:hover { color: var(--paper); background: rgba(243,245,247,.06); }
-.tabs button[aria-selected="true"] { background: rgba(243,245,247,.08); border-color: var(--teal); color: var(--paper); font-weight: 600; }
-.tabs button:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
-.feats { min-width: 0; }
-.feat { height: 100%; background: rgba(243,245,247,.05); border: 1px solid var(--line-dark); border-radius: 24px; padding: clamp(28px, 5vw, 56px); min-height: 240px; display: flex; align-items: center; }
-.feat[hidden] { display: none; }
-.feat p { font-size: clamp(22px, 2.8vw, 32px); font-weight: 500; line-height: 1.4; letter-spacing: -.01em; max-width: 640px; }
-.code-bar { display: flex; gap: 7px; padding: 14px 18px; border-bottom: 1px solid var(--line-dark); }
-.code-bar i { width: 10px; height: 10px; border-radius: 50%; background: rgba(243,245,247,.2); }
-.code pre { padding: 24px; overflow-x: auto; font-family: ui-monospace, 'JetBrains Mono', Consolas, monospace; font-size: 14px; line-height: 1.8; color: var(--paper); }
-.code b { font-weight: 400; }
-.code .k { color: var(--teal); }
-.code .s { color: var(--paper); }
-.code .risk { color: var(--red); }
-.code .warn { color: var(--amber); }
-.code-bar { align-items: center; }
-.code-bar span { margin-left: 10px; font-family: ui-monospace, 'JetBrains Mono', Consolas, monospace; font-size: 12px; color: var(--on-dark-2); }
-.code-bar small { margin-left: auto; font-size: 12px; color: var(--on-dark-2); }
-.code .n { color: var(--amber); }
+/* Soluciones */
+.products { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-top: 48px; }
+.product { display: flex; flex-direction: column; align-items: flex-start; background: rgba(243,245,247,.05); border: 1px solid var(--line-dark); border-radius: 24px; padding: clamp(28px, 4vw, 44px); scroll-margin-top: 96px; }
+.product h3 { font-size: clamp(24px, 2.6vw, 30px); margin-bottom: 12px; }
+.product p { color: var(--on-dark-2); max-width: 480px; }
+.product .more { margin-top: auto; padding-top: 28px; font-size: 14px; font-weight: 600; color: var(--teal); }
+.product .more:hover { color: var(--paper); }
 
 /* Prueba: Unvish Guard */
 .try { background: #fff; }
@@ -202,6 +176,41 @@ nav.is-up .up-label { max-width: 120px; margin-left: 10px; opacity: 1; }
 }
 @media (prefers-reduced-motion: reduce) { .sc-call { display: none; } .avatar::before, .avatar::after { display: none; } }
 
+/* Privacidad */
+.priv { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 48px; }
+.priv article { border: 1px solid var(--line-dark); border-radius: 20px; padding: 28px; background: rgba(243,245,247,.04); }
+.priv h3 { font-size: 18px; margin-bottom: 8px; color: var(--paper); }
+.priv p { font-size: 15px; line-height: 1.55; color: var(--on-dark-2); }
+.priv-links { display: flex; gap: 14px; align-items: center; margin-top: 36px; font-size: 14px; color: var(--on-dark-2); }
+.priv-links a { color: var(--teal); font-weight: 600; }
+.priv-links a:hover { color: var(--paper); }
+
+/* Para organizaciones */
+.integ { scroll-margin-top: 72px; }
+.flow { list-style: none; display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; margin-top: 48px; }
+.flow li { position: relative; background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 24px 20px; }
+.flow li:not(:last-child)::after { content: ""; position: absolute; top: 50%; right: -16px; width: 16px; height: 2px; background: var(--slate); }
+.flow .step { display: inline-grid; place-items: center; width: 28px; height: 28px; margin-bottom: 14px; border-radius: 50%; border: 1px solid var(--line); font-size: 13px; font-weight: 600; color: var(--slate); }
+.flow h3 { font-size: 17px; margin-bottom: 8px; }
+.flow p { font-size: 14px; line-height: 1.5; color: var(--ink-2); }
+.flow li.us { background: var(--navy); border-color: var(--navy); }
+.flow li.us .step { border-color: rgba(66,198,177,.5); color: var(--teal); }
+.flow li.us h3 { color: var(--paper); }
+.flow li.us p { color: var(--on-dark-2); }
+.code { max-width: 760px; margin: 40px auto 0; background: var(--navy); border: 1px solid var(--line-dark); border-radius: 20px; overflow: hidden; }
+.code-bar { display: flex; align-items: center; gap: 7px; padding: 14px 18px; border-bottom: 1px solid var(--line-dark); }
+.code-bar i { width: 10px; height: 10px; border-radius: 50%; background: rgba(243,245,247,.2); }
+.code-bar span { margin-left: 10px; font-family: ui-monospace, 'JetBrains Mono', Consolas, monospace; font-size: 12px; color: var(--on-dark-2); }
+.code-bar small { margin-left: auto; font-size: 12px; color: var(--on-dark-2); }
+.code pre { padding: 24px; overflow-x: auto; font-family: ui-monospace, 'JetBrains Mono', Consolas, monospace; font-size: 14px; line-height: 1.8; color: var(--paper); }
+.code b { font-weight: 400; }
+.code .k { color: var(--teal); }
+.code .s { color: var(--paper); }
+.code .risk { color: var(--red); }
+.code .warn, .code .n { color: var(--amber); }
+.team-sec { background: #fff; }
+.org-cta { display: flex; justify-content: center; margin-top: 40px; }
+
 /* Equipo */
 .team { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; margin-top: 48px; }
 .sub { font-size: 26px; margin-top: 72px; }
@@ -231,16 +240,17 @@ footer { background: #fff; border-top: 1px solid var(--line); padding-block: 64p
 .foot h4 { font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--slate); margin-bottom: 18px; font-weight: 600; }
 .foot ul { list-style: none; display: grid; gap: 10px; font-size: 15px; }
 .foot ul a:hover { color: var(--teal-ink); }
-.legal { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 13px; color: var(--ink-2); }
+.legal a:hover { color: var(--teal-ink); }
+.legal { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 13px; color: var(--ink-2); }
 
 @media (max-width: 860px) {
   .links { display: none; }
   section { padding-block: 76px; }
   .intro { padding-top: 64px; }
-      .sol { grid-template-columns: 1fr; }
-  .feat { min-height: 180px; }
-    .flow { grid-template-columns: 1fr; gap: 22px; }
-  .flow li:not(:last-child)::after { top: auto; bottom: -22px; right: auto; left: 32px; width: 2px; height: 22px; }
+        .products { grid-template-columns: 1fr; }
+  .priv { grid-template-columns: 1fr; gap: 12px; }
+  .flow { grid-template-columns: 1fr; gap: 22px; }
+  .flow li:not(:last-child)::after { top: auto; bottom: -22px; right: auto; left: 34px; width: 2px; height: 22px; }
   .try-grid { grid-template-columns: 1fr; gap: 48px; }
   .team { grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 32px; }
   .person { position: relative; padding: 16px; border-radius: 18px; }
@@ -269,8 +279,8 @@ footer { background: #fff; border-top: 1px solid var(--line); padding-block: 64p
 <nav>
   <div class="wrap nav-in">
     <a class="logo" href="#" aria-label="Unvish"><img src="img/Isotipo-web.svg" alt=""><span class="up-label">Volver arriba</span></a>
-    <div class="links"><a href="#solucion">La solución</a><a href="#prueba">Unvish Guard</a><a href="#nosotros">Nosotros</a></div>
-    <a class="btn dark" href="#contacto">Contacto</a>
+    <div class="links"><a href="#prueba">Unvish Guard</a><a href="#organizaciones">Organizaciones</a><a href="#privacidad">Privacidad</a><a href="#nosotros">Nosotros</a></div>
+    <a class="btn dark" href="#prueba">Pedir acceso</a>
   </div>
 </nav>
 
@@ -278,9 +288,12 @@ footer { background: #fff; border-top: 1px solid var(--line); padding-block: 64p
   <img class="hacker-img" src="img/hacker.png" alt="" aria-hidden="true">
   <div class="scanbar" aria-hidden="true"></div>
   <div class="wrap">
-    <h1>El fraude telefónico se detecta en la <span class="hl">conversación.</span></h1>
-    <p>El vishing ya no se combate solo con listas de números: los criminales siguen guiones cada vez más convincentes, suplantan identidades y generan millones de dólares de perjuicio económico cada año.</p>
-    <a class="btn primary" href="#solucion">Conozca cómo trabajamos</a>
+    <h1>Inteligencia artificial para <span class="hl">combatir el fraude.</span></h1>
+    <p>Conozca cómo la tecnología puede ayudarle a identificar señales de fraude e ingeniería social en telecomunicaciones, protegiendo personas y organizaciones.</p>
+    <div class="ctas">
+      <a class="btn primary" href="#prueba">Conocer Unvish Guard</a>
+      <a class="btn outline" href="#organizaciones">Soy una organización</a>
+    </div>
   </div>
 </header>
 
@@ -288,9 +301,8 @@ footer { background: #fff; border-top: 1px solid var(--line); padding-block: 64p
   <div class="wrap">
     <div class="kicker">Qué es Unvish</div>
     <div class="about">
-      <p>Somos una empresa uruguaya especializada en el desarrollo de software para la detección de fraude e ingeniería social en comunicaciones.</p>
+      <p>Somos una empresa uruguaya especializada en el desarrollo de software para seguridad y fraude en comunicaciones.</p>
       <p>Nuestros modelos permiten analizar el contenido de una conversación, identificar señales asociadas a posibles amenazas y generar una evaluación de riesgo estructurada.</p>
-      <p>Trabajamos con operadores y organizaciones que buscan innovar sin asumir los costos y la complejidad de soluciones propias.</p>
     </div>
   </div>
 </section>
@@ -306,57 +318,21 @@ footer { background: #fff; border-top: 1px solid var(--line); padding-block: 64p
   </div>
 </section>
 
-<section id="solucion" class="on-dark">
+<section id="soluciones" class="on-dark">
   <div class="wrap">
-    <div class="kicker">La solución</div>
-    <h2>Una lectura clara de <span class="hl">cada conversación.</span></h2>
-    <p class="lead">Evaluamos la intención y el contexto de cada conversación, más allá de palabras o frases puntuales.</p>
-    <div class="sol">
-      <div class="tabs" role="tablist" id="featTabs" aria-label="Qué entrega la solución">
-        <button role="tab" aria-selected="true">Nivel de riesgo</button>
-        <button role="tab" aria-selected="false">Tipo de fraude</button>
-        <button role="tab" aria-selected="false">Señales detectadas</button>
-        <button role="tab" aria-selected="false">Nivel de confianza</button>
-      </div>
-      <div class="feats" id="featPanels">
-        <article class="feat" role="tabpanel"><p>Una puntuación que indica qué tan probable es que la conversación sea un intento de estafa.</p></article>
-        <article class="feat" role="tabpanel" hidden><p>La modalidad más probable, por ejemplo suplantación de una entidad bancaria.</p></article>
-        <article class="feat" role="tabpanel" hidden><p>Las razones concretas detrás de cada alerta, para revisión y auditoría.</p></article>
-        <article class="feat" role="tabpanel" hidden><p>Qué tan firme es la evaluación, para calibrar la respuesta.</p></article>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="integracion" class="integ">
-  <div class="wrap">
-    <div class="kicker">Cómo se integra</div>
-    <h2>Inteligencia que se adapta a <span class="hl">su infraestructura.</span></h2>
-    <ol class="flow">
-      <li><h3>Comunicación</h3><p>Una llamada o conversación gestionada por la organización.</p></li>
-      <li><h3>Preparación de la conversación</h3><p>El audio se convierte en un formato que los modelos pueden analizar. La organización puede resolverlo con sus propios medios o apoyarse en Unvish para esta etapa.</p></li>
-      <li class="us"><h3>Unvish AI</h3><p>Nuestros modelos analizan el contexto de la conversación y evalúan el riesgo.</p></li>
-      <li class="us"><h3>API de resultados</h3><p>Riesgo, clasificación e indicadores detectados.</p></li>
-      <li><h3>Sistemas del cliente</h3><p>La organización define las acciones según sus políticas: alertar al cliente, derivar a un analista, registrar el caso o bloquear.</p></li>
-    </ol>
-    <div class="code integ-code">
-      <div class="code-bar"><i></i><i></i><i></i><span>response.json</span><small>Ejemplo ilustrativo</small></div>
-<pre><code>{
-  <b class="k">"conversation_id"</b>: <b class="s">"c_7f3a9e"</b>,
-  <b class="k">"risk"</b>: {
-    <b class="k">"score"</b>: <b class="risk">0.93</b>,
-    <b class="k">"level"</b>: <b class="risk">"high"</b>,
-    <b class="k">"confidence"</b>: <b class="n">0.91</b>
-  },
-  <b class="k">"classification"</b>: {
-    <b class="k">"category"</b>: <b class="s">"bank_impersonation"</b>
-  },
-  <b class="k">"signals"</b>: [
-    <b class="warn">"verification_code_request"</b>,
-    <b class="warn">"urgency"</b>,
-    <b class="warn">"keep_on_line_request"</b>
-  ]
-}</code></pre>
+    <div class="kicker">Soluciones</div>
+    <h2>Una tecnología, <span class="hl">múltiples aplicaciones.</span></h2>
+    <div class="products">
+      <article class="product" id="guard">
+        <h3>Unvish Guard</h3>
+        <p>Aplicación para Android que analiza una llamada y avisa cuando detecta señales de posible fraude.</p>
+        <a class="more" href="#prueba">Conocer Unvish Guard</a>
+      </article>
+      <article class="product" id="motor">
+        <h3>Unvish Core</h3>
+        <p>La tecnología detrás de Guard, disponible para integrarse en los sistemas de operadores y organizaciones mediante API.</p>
+        <a class="more" href="#contacto">Coordinar un piloto</a>
+      </article>
     </div>
   </div>
 </section>
@@ -407,7 +383,59 @@ footer { background: #fff; border-top: 1px solid var(--line); padding-block: 64p
   </div>
 </section>
 
-<section id="nosotros">
+<section id="privacidad" class="on-dark">
+  <div class="wrap">
+    <div class="kicker">Privacidad</div>
+    <h2>Su confianza es <span class="hl">parte del producto.</span></h2>
+    <p class="lead">Unvish Guard analiza una llamada solo cuando usted lo decide, y la procesa sin guardarla.</p>
+    <div class="priv">
+      <article><h3>Usted decide cuándo</h3><p>Unvish se suma a la llamada solo cuando usted toca el botón. Al entrar, ambas partes escuchan un aviso de que la llamada se analiza para prevenir estafas.</p></article>
+      <article><h3>Nada se guarda</h3><p>El audio y su transcripción se procesan en memoria y se descartan al terminar el análisis.</p></article>
+      <article><h3>Servidor propio</h3><p>El análisis corre en un servidor propio, no en una nube de terceros. La app y la central telefónica no se conectan a Internet.</p></article>
+      <article><h3>Alertas que se explican</h3><p>Cada alerta indica qué señales la dispararon. La decisión siempre es suya.</p></article>
+      <article><h3>Su historial, en su teléfono</h3><p>El historial de llamadas y los números quedan solo en su dispositivo, salvo que usted autorice otra cosa.</p></article>
+      <article><h3>Mejora con consentimiento</h3><p>Una conversación solo se usa para mejorar los modelos si la persona lo autoriza expresamente.</p></article>
+    </div>
+    <p class="priv-links"><a href="privacidad.html">Política de privacidad</a><span aria-hidden="true">|</span><a href="terminos.html">Términos de uso</a></p>
+  </div>
+</section>
+
+<section id="organizaciones" class="integ">
+  <div class="wrap">
+    <div class="kicker">Para organizaciones</div>
+    <h2>Inteligencia que se adapta a <span class="hl">su infraestructura.</span></h2>
+    <p class="lead">Operadores, bancos y centros de contacto pueden incorporar el motor de Unvish a sus propios sistemas, sin asumir el costo y la complejidad de desarrollar una solución propia.</p>
+    <ol class="flow">
+      <li><span class="step">1</span><h3>Comunicación</h3><p>Una llamada o conversación gestionada por la organización.</p></li>
+      <li><span class="step">2</span><h3>Preparación de la conversación</h3><p>El audio se convierte en un formato que los modelos pueden analizar. La organización puede resolverlo con sus propios medios o apoyarse en Unvish para esta etapa.</p></li>
+      <li class="us"><span class="step">3</span><h3>Unvish Core</h3><p>Nuestros modelos analizan el contexto de la conversación y evalúan el riesgo.</p></li>
+      <li class="us"><span class="step">4</span><h3>API de resultados</h3><p>Riesgo, clasificación e indicadores detectados.</p></li>
+      <li><span class="step">5</span><h3>Sistemas del cliente</h3><p>La organización define las acciones según sus políticas: alertar al cliente, derivar a un analista, registrar el caso o bloquear.</p></li>
+    </ol>
+    <div class="code">
+      <div class="code-bar"><i></i><i></i><i></i><span>response.json</span><small>Ejemplo ilustrativo de respuesta</small></div>
+<pre><code>{
+  <b class="k">"conversation_id"</b>: <b class="s">"c_7f3a9e"</b>,
+  <b class="k">"risk"</b>: {
+    <b class="k">"score"</b>: <b class="risk">0.93</b>,
+    <b class="k">"level"</b>: <b class="risk">"high"</b>,
+    <b class="k">"confidence"</b>: <b class="n">0.91</b>
+  },
+  <b class="k">"classification"</b>: {
+    <b class="k">"category"</b>: <b class="s">"bank_impersonation"</b>
+  },
+  <b class="k">"signals"</b>: [
+    <b class="warn">"verification_code_request"</b>,
+    <b class="warn">"urgency"</b>,
+    <b class="warn">"keep_on_line_request"</b>
+  ]
+}</code></pre>
+    </div>
+    <div class="org-cta"><a class="btn dark" href="#contacto">Coordinar un piloto</a></div>
+  </div>
+</section>
+
+<section id="nosotros" class="team-sec">
   <div class="wrap">
     <div class="kicker">Sobre nosotros</div>
     <h2>Capacidad técnica para desarrollar <span class="hl">soluciones inteligentes.</span></h2>
@@ -449,33 +477,14 @@ footer { background: #fff; border-top: 1px solid var(--line); padding-block: 64p
         <a class="logo" href="#"><img src="img/Imagotipo-web.svg" alt="Unvish"></a>
         <div class="support"><span>Apoya:</span><a href="https://cie.ort.edu.uy/" target="_blank" rel="noopener noreferrer"><img src="img/cie.png" alt="Centro de Innovación y Emprendimientos, Universidad ORT"></a></div>
       </div>
-      <div><h4>Navegación</h4><ul><li><a href="#solucion">La solución</a></li><li><a href="#prueba">Unvish Guard</a></li><li><a href="#nosotros">Nosotros</a></li></ul></div>
+      <div><h4>Navegación</h4><ul><li><a href="#prueba">Unvish Guard</a></li><li><a href="#organizaciones">Organizaciones</a></li><li><a href="#privacidad">Privacidad</a></li><li><a href="#nosotros">Nosotros</a></li></ul></div>
       <div><h4>Contacto</h4><ul><li><a href="mailto:contacto@unvish.uy">contacto@unvish.uy</a></li><li><a href="#" target="_blank" rel="noopener noreferrer">LinkedIn</a></li></ul></div>
     </div>
-    <div class="legal">© 2026 Unvish</div>
+    <div class="legal"><span>© 2026 Unvish</span><a href="privacidad.html">Política de privacidad</a><a href="terminos.html">Términos de uso</a></div>
   </div>
 </footer>
 
 <script>
-// Pestañas de la solución
-const tabs = [...document.querySelectorAll('#featTabs button')];
-const panels = [...document.querySelectorAll('#featPanels .feat')];
-const show = i => {
-  tabs.forEach((x, j) => { x.setAttribute('aria-selected', j === i); x.tabIndex = j === i ? 0 : -1; });
-  panels.forEach((p, j) => p.hidden = j !== i);
-};
-tabs.forEach((t, i) => {
-  t.addEventListener('click', () => show(i));
-  t.addEventListener('keydown', e => {
-    const d = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
-    if (!d) return;
-    e.preventDefault();
-    const n = (i + d + tabs.length) % tabs.length;
-    show(n); tabs[n].focus();
-  });
-});
-show(0);
-
 // Al llegar al logo del footer, el isotipo del menú pasa a ser el botón "Volver arriba"
 const navEl = document.querySelector('nav');
 const navLogo = navEl.querySelector('.logo');
