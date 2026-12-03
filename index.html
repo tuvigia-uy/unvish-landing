@@ -174,9 +174,9 @@ nav.is-up .up-label { max-width: 120px; margin-left: 10px; opacity: 1; }
 @media (prefers-reduced-motion: reduce) { .sc-call { display: none; } .avatar::before, .avatar::after { display: none; } }
 
 /* Para organizaciones */
-.integ { scroll-margin-top: 72px; }
+.integ { scroll-margin-top: 72px; background: #fff; }
 .flow { list-style: none; display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; margin-top: 48px; }
-.flow li { position: relative; background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 24px 20px; }
+.flow li { position: relative; background: var(--paper); border: 1px solid var(--line); border-radius: 20px; padding: 24px 20px; }
 .flow li:not(:last-child)::after { content: ""; position: absolute; top: 50%; right: -16px; width: 16px; height: 2px; background: var(--slate); }
 .flow .step { display: inline-grid; place-items: center; width: 28px; height: 28px; margin-bottom: 14px; border-radius: 50%; border: 1px solid var(--line); font-size: 13px; font-weight: 600; color: var(--slate); }
 .flow h3 { font-size: 17px; margin-bottom: 8px; }
@@ -196,7 +196,7 @@ nav.is-up .up-label { max-width: 120px; margin-left: 10px; opacity: 1; }
 .code .s { color: var(--paper); }
 .code .risk { color: var(--red); }
 .code .warn, .code .n { color: var(--amber); }
-.team-sec { background: #fff; }
+.team-sec { background: var(--paper); }
 .org-cta { display: flex; justify-content: center; margin-top: 40px; }
 
 /* Equipo */
@@ -282,8 +282,8 @@ footer { background: #fff; border-top: 1px solid var(--line); padding-block: 64p
 <nav>
   <div class="wrap nav-in">
     <a class="logo" href="#" aria-label="Unvish"><img src="img/Isotipo-web.svg" alt=""><span class="up-label">Volver arriba</span></a>
-    <div class="links"><a href="#prueba">Unvish Guard</a><a href="#nosotros">Nosotros</a><a href="#organizaciones">Organizaciones</a></div>
-    <a class="btn dark" href="#contacto" data-interes="guard">Pedir acceso</a>
+    <div class="links"><a href="#prueba">Unvish Guard</a><a href="#organizaciones">Organizaciones</a><a href="#nosotros">Nosotros</a></div>
+    <a class="btn dark" href="#contacto" data-interes="guard">Solicitar más información</a>
   </div>
 </nav>
 
@@ -385,20 +385,6 @@ footer { background: #fff; border-top: 1px solid var(--line); padding-block: 64p
   </div>
 </section>
 
-<section id="nosotros" class="team-sec">
-  <div class="wrap">
-    <div class="kicker">Sobre nosotros</div>
-    <h2>Capacidad técnica para desarrollar <span class="hl">soluciones inteligentes.</span></h2>
-    <p class="lead">Somos un equipo multidisciplinario con experiencia en ingeniería de software, prevención de fraude y gestión de proyectos.</p>
-    <div class="team">
-      <article class="person"><h3>Daniel Martínez</h3><p>CEO</p><a class="in" href="https://www.linkedin.com/in/danielmartinezuy/" aria-label="LinkedIn de Daniel Martínez" title="LinkedIn de Daniel Martínez" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3v-11zm6.5 0h3.8v1.5h.1c.5-1 1.8-1.8 3.7-1.8 3.9 0 4.6 2.5 4.6 5.8v5.5h-4v-4.9c0-1.2 0-2.7-1.7-2.7s-1.9 1.3-1.9 2.6v5h-4v-11z"/></svg></a></article>
-      <article class="person"><h3>Mauricio Calcagno</h3><p>CTO</p><a class="in" href="https://www.linkedin.com/in/mauricio-calcagno-b5996549/" aria-label="LinkedIn de Mauricio Calcagno" title="LinkedIn de Mauricio Calcagno" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3v-11zm6.5 0h3.8v1.5h.1c.5-1 1.8-1.8 3.7-1.8 3.9 0 4.6 2.5 4.6 5.8v5.5h-4v-4.9c0-1.2 0-2.7-1.7-2.7s-1.9 1.3-1.9 2.6v5h-4v-11z"/></svg></a></article>
-      <article class="person"><h3>Sebastián Vilardo</h3><p>Software Engineer</p><a class="in" href="https://www.linkedin.com/in/sebasti%C3%A1n-vilardo-4a2672149/" aria-label="LinkedIn de Sebastián Vilardo" title="LinkedIn de Sebastián Vilardo" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3v-11zm6.5 0h3.8v1.5h.1c.5-1 1.8-1.8 3.7-1.8 3.9 0 4.6 2.5 4.6 5.8v5.5h-4v-4.9c0-1.2 0-2.7-1.7-2.7s-1.9 1.3-1.9 2.6v5h-4v-11z"/></svg></a></article>
-      <article class="person"><h3>Yéssica Figueroa</h3><p>Delivery &amp; Analysis</p></article>
-    </div>
-  </div>
-</section>
-
 <section id="organizaciones" class="integ">
   <div class="wrap">
     <div class="kicker">Para organizaciones</div>
@@ -434,6 +420,20 @@ footer { background: #fff; border-top: 1px solid var(--line); padding-block: 64p
   </div>
 </section>
 
+<section id="nosotros" class="team-sec">
+  <div class="wrap">
+    <div class="kicker">Sobre nosotros</div>
+    <h2>Capacidad técnica para desarrollar <span class="hl">soluciones inteligentes.</span></h2>
+    <p class="lead">Somos un equipo multidisciplinario con experiencia en ingeniería de software, prevención de fraude y gestión de proyectos.</p>
+    <div class="team">
+      <article class="person"><h3>Daniel Martínez</h3><p>CEO</p><a class="in" href="https://www.linkedin.com/in/danielmartinezuy/" aria-label="LinkedIn de Daniel Martínez" title="LinkedIn de Daniel Martínez" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3v-11zm6.5 0h3.8v1.5h.1c.5-1 1.8-1.8 3.7-1.8 3.9 0 4.6 2.5 4.6 5.8v5.5h-4v-4.9c0-1.2 0-2.7-1.7-2.7s-1.9 1.3-1.9 2.6v5h-4v-11z"/></svg></a></article>
+      <article class="person"><h3>Mauricio Calcagno</h3><p>CTO</p><a class="in" href="https://www.linkedin.com/in/mauricio-calcagno-b5996549/" aria-label="LinkedIn de Mauricio Calcagno" title="LinkedIn de Mauricio Calcagno" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3v-11zm6.5 0h3.8v1.5h.1c.5-1 1.8-1.8 3.7-1.8 3.9 0 4.6 2.5 4.6 5.8v5.5h-4v-4.9c0-1.2 0-2.7-1.7-2.7s-1.9 1.3-1.9 2.6v5h-4v-11z"/></svg></a></article>
+      <article class="person"><h3>Sebastián Vilardo</h3><p>Software Engineer</p><a class="in" href="https://www.linkedin.com/in/sebasti%C3%A1n-vilardo-4a2672149/" aria-label="LinkedIn de Sebastián Vilardo" title="LinkedIn de Sebastián Vilardo" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3v-11zm6.5 0h3.8v1.5h.1c.5-1 1.8-1.8 3.7-1.8 3.9 0 4.6 2.5 4.6 5.8v5.5h-4v-4.9c0-1.2 0-2.7-1.7-2.7s-1.9 1.3-1.9 2.6v5h-4v-11z"/></svg></a></article>
+      <article class="person"><h3>Yéssica Figueroa</h3><p>Delivery &amp; Analysis</p></article>
+    </div>
+  </div>
+</section>
+
 <footer>
   <div class="wrap">
     <div class="foot">
@@ -441,7 +441,7 @@ footer { background: #fff; border-top: 1px solid var(--line); padding-block: 64p
         <a class="logo" href="#"><img src="img/Imagotipo-web.svg" alt="Unvish"></a>
         <div class="support"><span>Apoya:</span><a href="https://cie.ort.edu.uy/" target="_blank" rel="noopener noreferrer"><img src="img/cie.png" alt="Centro de Innovación y Emprendimientos, Universidad ORT"></a></div>
       </div>
-      <div><h4>Navegación</h4><ul><li><a href="#prueba">Unvish Guard</a></li><li><a href="#nosotros">Nosotros</a></li><li><a href="#organizaciones">Organizaciones</a></li></ul></div>
+      <div><h4>Navegación</h4><ul><li><a href="#prueba">Unvish Guard</a></li><li><a href="#organizaciones">Organizaciones</a></li><li><a href="#nosotros">Nosotros</a></li></ul></div>
       <div><h4>Contacto</h4><ul><li><a href="mailto:contacto@unvish.uy">contacto@unvish.uy</a></li></ul></div>
     </div>
     <div class="legal"><span>© 2026 Unvish</span></div>
