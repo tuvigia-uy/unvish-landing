@@ -301,7 +301,7 @@ footer { background: #fff; border-top: 1px solid var(--line); padding-block: 64p
   <div class="wrap nav-in">
     <a class="logo" href="#" aria-label="Unvish"><img src="img/Isotipo-web.svg" alt=""><span class="up-label">Volver arriba</span></a>
     <div class="links"><a href="#prueba">Unvish Guard</a><a href="#organizaciones">Organizaciones</a><a href="#nosotros">Nosotros</a></div>
-    <a class="btn dark" href="#contacto" data-interes="guard">Solicitar más información</a>
+    <a class="btn dark" href="#contacto" data-interes="otro">Contacto</a>
   </div>
 </nav>
 
@@ -512,7 +512,7 @@ const status = document.getElementById('formStatus');
 const send = leadForm.querySelector('button[type="submit"]');
 document.querySelectorAll('[data-interes]').forEach(a => a.addEventListener('click', e => {
   e.preventDefault();
-  leadForm.querySelector('#interes').value = a.dataset.interes === 'core' ? 'Unvish Core' : 'Unvish Guard';
+  leadForm.querySelector('#interes').value = { guard: 'Unvish Guard', core: 'Unvish Core', otro: 'Otro' }[a.dataset.interes] || 'Unvish Guard';
   status.className = 'form-status'; status.textContent = '';
   leadForm.classList.remove('sent');
   modal.showModal();
