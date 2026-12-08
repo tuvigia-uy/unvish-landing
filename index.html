@@ -136,7 +136,8 @@ nav.is-up .up-label { max-width: 120px; margin-left: 10px; opacity: 1; }
 .try-copy .lead strong { color: var(--navy); font-weight: 600; }
 .try-demo { display: flex; flex-direction: column; align-items: center; gap: 18px; }
 .try-notes { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--line); display: grid; gap: 6px; }
-.try-cta { margin-top: 28px; }
+.try-copy .btn { margin-top: 16px; }
+.try-cta { display: none; }
 .try-notes p { font-size: 13px; line-height: 1.5; color: var(--ink-2); }
 .phone { width: 286px; height: 580px; padding: 11px; border-radius: 46px; background: #0b1320; box-shadow: 0 30px 70px rgba(16,28,44,.28), inset 0 0 0 2px #22344d; position: relative; }
 .phone::before { content: ""; position: absolute; top: 20px; left: 50%; width: 84px; height: 22px; margin-left: -42px; border-radius: 12px; background: #000; z-index: 5; }
@@ -280,6 +281,8 @@ footer { background: #fff; border-top: 1px solid var(--line); padding-block: 64p
   .flow li:not(:last-child)::after { top: auto; bottom: -22px; right: auto; left: 34px; width: 2px; height: 22px; }
   .try-grid { grid-template-columns: 1fr; gap: 48px; }
   .code { display: none; }
+  .try-copy .btn { display: none; }
+  .try-cta { display: flex; justify-content: center; margin-top: 28px; }
   .team { grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 32px; }
   .person { position: relative; padding: 16px; border-radius: 18px; }
   .person h3 { font-size: 15px; line-height: 1.25; padding-right: 34px; }
@@ -365,6 +368,7 @@ footer { background: #fff; border-top: 1px solid var(--line); padding-block: 64p
       <div class="try-brand"><img class="try-logo" src="img/unvishGuard-web.svg" alt="Unvish Guard"></div>
       <h2>Vea a Unvish analizar una conversación <span class="hl">en tiempo real.</span></h2>
       <p class="lead"><strong>Unvish Guard</strong> es una aplicación móvil que permite experimentar las capacidades de nuestra tecnología durante una llamada.</p>
+      <a class="btn dark" href="#contacto" data-interes="guard">Solicitar más información</a>
     </div>
     <figure class="try-demo">
       <div class="phone" role="img" aria-label="Simulación ilustrativa: una llamada de número desconocido y Unvish Guard marcando el riesgo hasta emitir una alerta">
